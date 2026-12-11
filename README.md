@@ -10,12 +10,16 @@ I have been programming since **2012**. At this stage, I am keeping my technical
 
 - **C#**
 - **SQL**
-- **R**
-- **RStudio**
+- **R** — Programming language
+- **RStudio** — Integrated Development Environment (IDE) for R
 
 ## Current Learning Focus
 
-I am currently focusing on strengthening my skills in **R and RStudio**, while continuing to work with **C# and SQL**.
+I am currently focusing on learning **R** using **RStudio**, while continuing to work with **C# and SQL**.
+
+## Areas of Interest
+
+- Banking, Financial Services, and Financial Technology
 
 ---
 
