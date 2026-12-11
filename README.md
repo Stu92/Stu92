@@ -1,26 +1,26 @@
 # Hi, I'm Bismarck Gael Cerda Alonzo
 
-### Systems Engineer | Software Developer
+### Systems Engineer | Software Development | Business Intelligence & Data Analytics
 
-I am a Systems Engineer with an interest in software development, databases, and data analysis.
+I am a Systems Engineer with a background in software development and a strong interest in business intelligence and data analytics. I have been programming since **2012**, working across application development, databases, and data-focused solutions.
 
-I have been programming since **2012**. At this stage, I am keeping my technical profile focused on the technologies I am working with and studying.
+My work and technical interests bring together software engineering and data: developing applications, working with relational databases, building and understanding data processes, and using analytical methods to transform data into meaningful information that supports decision-making.
+
+I am particularly interested in how technology and data can create value in business, especially in banking and financial services.
 
 ## Technical Skills
 
 **Programming Languages**
 - C#
 
-**Data Analysis Languages**
-- SQL
+**Data Analysis**
 - R
+
+**Database Query Languages**
+- SQL
 
 **Integrated Development Environments (IDEs)**
 - RStudio
-
-## Current Learning Focus
-
-I am currently focusing on learning **R** using **RStudio**, while continuing to work with **C# and SQL**.
 
 ## Areas of Interest
 
@@ -28,4 +28,4 @@ I am currently focusing on learning **R** using **RStudio**, while continuing to
 
 ---
 
-*Learning step by step and building a solid technical foundation.*
+*Continuously developing my skills in software engineering, business intelligence, and data analytics.*
