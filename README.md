@@ -8,10 +8,15 @@ I have been programming since **2012**. At this stage, I am keeping my technical
 
 ## Technical Skills
 
-- **C#**
-- **SQL**
-- **R** — Programming language
-- **RStudio** — Integrated Development Environment (IDE) for R
+**Programming Languages**
+- C#
+
+**Data Analysis Languages**
+- SQL
+- R
+
+**Integrated Development Environments (IDEs)**
+- RStudio
 
 ## Current Learning Focus
 
