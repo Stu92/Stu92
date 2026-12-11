@@ -6,7 +6,7 @@ I am a Systems Engineer with a background in software development and a strong i
 
 I am pursuing a **Master's degree in Business Intelligence and Data Analytics**, strengthening my knowledge of data analysis, business intelligence, and data-driven decision-making.
 
-My work and technical interests bring together software engineering and data: developing applications, working with relational databases, building and understanding data processes, and using analytical methods to transform data into meaningful information that supports decision-making.
+My work and technical interests bring together software engineering and data: developing applications, working with relational databases, designing ETL processes, and using analytical methods to transform data into meaningful information that supports decision-making.
 
 I am particularly interested in how technology and data can create value in business, especially in banking and financial services.
 
@@ -20,6 +20,9 @@ I am particularly interested in how technology and data can create value in busi
 
 **Database Query Languages**
 - SQL
+
+**Data Integration & ETL**
+- SQL Server Integration Services (SSIS) — development of ETL packages and workflows to extract, transform, and load data.
 
 **Integrated Development Environments (IDEs)**
 - RStudio
